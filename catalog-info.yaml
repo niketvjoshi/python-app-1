@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: python-app-1
+  description: A Flask application for {{values.app_env}} environment
+  annotations:
+    github.com/project-slug: niketvjoshi/python-app-1
+spec:
+  type: service
+  lifecycle: experimental
+  owner: development
